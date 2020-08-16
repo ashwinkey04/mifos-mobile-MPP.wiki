@@ -1,10 +1,3 @@
-
-
-# Kotlin Multiplatform POC
-author: [Ashwin Ramakrishnan ](https://www.github.com/ashwinkey04)
-***
-
-
 ## Why Kotlin Multiplatform?
 
 * Targeting more than just android naturally helps in increasing the userbase since more devices fall under focus.
