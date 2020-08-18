@@ -11,18 +11,19 @@
 
 ## How it works
 
+### Reusability
 Below is a simple example demonstrating how Kotlin multiplatform uses the shared code methodology.
 
 Let's say the app uses a resource returned by the function `giveSomething()` along with some platform specific code
 ***
-* `giveSomething()` is declared in the common kotlin resource( `SharedCode/commonMain/../common.kt`)
+* `giveSomething()` is declared in the common kotlin resource( *SharedCode/commonMain/../common.kt*)
 	```kotlin
 	class SharedClass{
 		fun giveSomething(): Type
 	  }
 	```
 ***
-* Android uses `giveSomething()` along with `androidStuff()`  in its source (`SharedCode/androidMain/../activity.kt`)
+* Android uses `giveSomething()` along with `androidStuff()`  in its source (*SharedCode/androidMain/../activity.kt*)
 	```kotlin
 	class activity{
 		fun somethingOnAndroid(){
@@ -31,7 +32,7 @@ Let's say the app uses a resource returned by the function `giveSomething()` alo
 	}
 	```
 	***
-* iOS imports `giveSomething()` and uses it along with `androidStuff()`  in its swift source `SharedCode/iosMain/../home.swift`
+* iOS imports `giveSomething()` and uses it along with `androidStuff()`  in its swift source (*SharedCode/iosMain/../home.swift*)
 	```kotlin
 	class home(){
 		func somethingOniOS(){
@@ -40,8 +41,27 @@ Let's say the app uses a resource returned by the function `giveSomething()` alo
 	}
 	```
 	***
+### `expect/actual`
 
 When some task demands the use of platform-specific code, kotlin multiplatform also provides the `expect/actual` pattern to solve the same
 
-## Footnotes 
+Below is an example to demonstrate the same
+* #### `common/.../main/.../User.kt`
+	```kotlin
+	expect  fun  generateUserId():  String
+	```
+	The expect function above uses the function in the corresponding actual functions defined in their respective platform's resources.
+
+* #### `common/.../iosMain/.../User.kt`
+	```kotlin
+	actual  fun  generateUserId():  String  =  "ios-" + (UIDevice.currentDevice.identifierForVendor ?:  NSUUID.UUID()).UUIDString
+	```
+* #### `common/.../androidMain/.../User.kt`
+	```kotlin
+	actual  fun  generateUserId():  String  =  "android-"  +  UUID.randomUUID().toString()
+	```
+
+***
+
+#### Footnotes 
 [^1] [https://www.jetbrains.com/lp/mobilecrossplatform](https://www.jetbrains.com/lp/mobilecrossplatform/)
