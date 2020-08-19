@@ -10,7 +10,7 @@
 
 
 ## How it works
-
+Jetbrains has an incredible starter tutorial for implementing Kotlin multiplatform on mobile projects which can be found [here](https://play.kotlinlang.org/hands-on/Targeting%20iOS%20and%20Android%20with%20Kotlin%20Multiplatform) [^2]
 ### Reusability
 Below is a simple example demonstrating how Kotlin multiplatform uses the shared code methodology.
 
@@ -63,5 +63,14 @@ Below is an example to demonstrate the same
 
 ***
 
-#### Footnotes 
+## Sample implementation
+I have implemented multiplatform on mifos-mobile to use a common function createApplicationScreenMessage() which works on both android and iOS. Refer this[^3] [Pull Request](https://github.com/ashwinkey04/mifos-mobile/pull/6) for more details on the same
+
+
+## Footnotes 
 [^1] [https://www.jetbrains.com/lp/mobilecrossplatform](https://www.jetbrains.com/lp/mobilecrossplatform/)
+
+[^2] [https://play.kotlinlang.org/hands-on/Targeting%20iOS%20and%20Android%20with%20Kotlin%20Multiplatform](https://play.kotlinlang.org/hands-on/Targeting%20iOS%20and%20Android%20with%20Kotlin%20Multiplatform)
+
+[^3] [https://github.com/ashwinkey04/mifos-mobile/pull/6](https://github.com/ashwinkey04/mifos-mobile/pull/6)
+
