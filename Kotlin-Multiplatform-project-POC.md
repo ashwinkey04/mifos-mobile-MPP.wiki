@@ -64,8 +64,9 @@ Below is an example to demonstrate the same
 ***
 
 ## Sample implementation
-I have implemented multiplatform on mifos-mobile to use a common function createApplicationScreenMessage() which works on both android and iOS. Refer this[^3] [Pull Request](https://github.com/ashwinkey04/mifos-mobile/pull/6) for more details on the same
+I have implemented multiplatform on mifos-mobile to use a common function createApplicationScreenMessage() which works on both android and iOS. Refer this [Pull Request](https://github.com/ashwinkey04/mifos-mobile/pull/6)[^3] for more details on the same
 
+> #### Update: Kotlin Multi platform is now in alpha, and jetbrains has laid out instructions for integrating KMM into an existing application in their [docs](https://kotlinlang.org/docs/mobile/integrate-in-existing-app.html) [^4]  
 
 ## Footnotes 
 [^1] [https://www.jetbrains.com/lp/mobilecrossplatform](https://www.jetbrains.com/lp/mobilecrossplatform/)
@@ -73,4 +74,6 @@ I have implemented multiplatform on mifos-mobile to use a common function create
 [^2] [https://play.kotlinlang.org/hands-on/Targeting%20iOS%20and%20Android%20with%20Kotlin%20Multiplatform](https://play.kotlinlang.org/hands-on/Targeting%20iOS%20and%20Android%20with%20Kotlin%20Multiplatform)
 
 [^3] [https://github.com/ashwinkey04/mifos-mobile/pull/6](https://github.com/ashwinkey04/mifos-mobile/pull/6)
+
+[^4] [https://kotlinlang.org/docs/mobile/integrate-in-existing-app.html](https://kotlinlang.org/docs/mobile/integrate-in-existing-app.html)
 
